@@ -1,8 +1,4 @@
-***
-
 ##1.9.4/1.10.X Versions
-
-***
 
 ####Version 3.0.4
 - HOT FIX - Fixes crashes related to inventory handling (inc. Greenhouses)
@@ -33,8 +29,6 @@
 
 ##1.8.9 Versions (No longer supported)
 
-***
-
 ####Version 2.0.1
 - Ported all recent 1.7.10 changes.
 
@@ -43,11 +37,9 @@
 ####Version 2.0.0
 - Features all the base blocks of Calculator as default.
 
-****
+***
 
 ##1.7.10 Versions (Still supported)
-
-****
 
 ####Version 1.1.3
 -Updated IC2 API
